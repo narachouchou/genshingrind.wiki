@@ -19,10 +19,10 @@ All in all, these comps are more optimal: at the same level of investment as les
 * Don’t throw out all your 3* weapons either! Thrilling Tales of Dragon Slayers + Harbinger of Dawn are actually best in slot (BiS) for some characters.
 
 ## Additional Resources
-[Character Builds Master Reference](https://docs.google.com/spreadsheets/d/e/2PACX-1vRq-sQxkvdbvaJtQAGG6iVz2q2UN9FCKZ8Mkyis87QHFptcOU3ViLh0_PJyMxFSgwJZrd10kbYpQFl1/pubhtml#)
-[Spiral Abyss Stats](https://spiralabyss.org/)
-[Character Infographics from KQM](https://keqingmains.com/infographics/)
-[Albedo Guide from KQM](https://keqingmains.com/albedo/)
-[Diluc Guide from KQM](https://keqingmains.com/diluc/)
-[Ganyu Guide from KQM](https://keqingmains.com/ganyu/)
-[Mona Guide from KQM](https://keqingmains.com/mona/)
+* [Character Builds Master Reference](https://docs.google.com/spreadsheets/d/e/2PACX-1vRq-sQxkvdbvaJtQAGG6iVz2q2UN9FCKZ8Mkyis87QHFptcOU3ViLh0_PJyMxFSgwJZrd10kbYpQFl1/pubhtml#)
+* [Spiral Abyss Stats](https://spiralabyss.org/)
+* [Character Infographics from KQM](https://keqingmains.com/infographics/)
+* [Albedo Guide from KQM](https://keqingmains.com/albedo/)
+* [Diluc Guide from KQM](https://keqingmains.com/diluc/)
+* [Ganyu Guide from KQM](https://keqingmains.com/ganyu/)
+* [Mona Guide from KQM](https://keqingmains.com/mona/)
