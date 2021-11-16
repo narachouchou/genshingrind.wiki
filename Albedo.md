@@ -1,5 +1,6 @@
 Noticed you like Albedo, so here’s an entire section on him. :D
-![](https://i.imgur.com/8hAqQ2h.png)
+
+![](https://cdn.gamerstopia.com/wp-content/uploads/Albedo-Wish-Art.jpg)
 
 As you probably already know, Albedo is designed as an off-field sub dps, with most of his damage coming from his defense-scaling E. However, his Q also has great scaling, though it scales off of attack instead of defense. Some people opt to take advantage of both his Q and E (Splitbedo), while others focus on his E (Turretbedo). From what I’ve heard, Splitbedo has a higher damage ceiling. I run this myself.
 
