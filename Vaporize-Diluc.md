@@ -1,4 +1,5 @@
 ![](https://i2.wp.com/keqingmains.com/wp-content/uploads/2021/09/diluc-vape.png?resize=952%2C345&ssl=1)
+
 **Disclaimer:** Diluc comps are not thought of too highly anymore. With the release of Hu Tao and recognition of Xiangling’s ability to hit like a Gordon Ramsay food truck, Diluc has been outshone as a Pyro DPS for a while.
 
 However, this isn’t to say he’s a weak character. His kit is also straightforward and easy to play. And since you have a good set and weapon for him (plus your Xiangling is unbuilt and you have no Zhongli for my girl Hu Tao), I think this team is a good option for you.
