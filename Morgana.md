@@ -15,7 +15,7 @@ Mona’s Q is very unique: in simple terms, it keeps the enemy frozen for longer
 # Character Builds
 | Character | Weapon | Artifact Set | Artifact Stats | Talent Leveling Priority |
 | ---| ---| --- | --- | --- |
-| Diona | Sacrificial Bow | 4p Nobless Oblige | HP/Healing Bonus circlet, HP sands, HP goblet | E > Q |
+| Diona | Sacrificial Bow | 4p Noblesse Oblige | HP/Healing Bonus circlet, HP sands, HP goblet | E > Q |
 | Venti | The Stringless | 4p Viridescent Venerer | EM Circlet, EM/ER sands, EM goblet | Q > E |
 | Mona | Favonius Codex/Thrilling Tales of Dragon Slayers (depending on ER) | 4p Tenacity of the Millelith | Crit rate circlet, ER sands*, Hydro/ATK goblet | Q |
 | Ganyu | Viridiscent Hunt (not really BiS, but best of the options you have) | 4p Blizzard Strayer | Crit damage circlet, ATK sands, Cryo goblet | Q = normal attack > E |
