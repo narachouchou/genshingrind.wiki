@@ -18,9 +18,9 @@ Even if you don’t end up playing this, I highly recommend building Bennett, th
 | Diluc | Wolf’s Gravestone | 4p Crimson Witch of Flames | Crit damage circlet, EM sands[3], Pyro goblet | Normal attack > E > Q |
 
 ## Footnotes
-[1] PJC is the best if Xingqiu has enough ER (170%-190%). Sacrificial may be easier to play.
-[2] Kazuha needs 160-180% ER.
-[3] With Bennett’s attack increase and the high attack from Wolf’s Gravestone, your attack may be oversaturated and you’ll likely do more damage with EM sands instead of Attack%.
+1. PJC is the best if Xingqiu has enough ER (170%-190%). Sacrificial may be easier to play.
+2. Kazuha needs 160-180% ER.
+3. With Bennett’s attack increase and the high attack from Wolf’s Gravestone, your attack may be oversaturated and you’ll likely do more damage with EM sands instead of Attack%.
 
 # Rotation
 Bennett Q + E > Xingqiu Q + E > Kazuha Q + E > Diluc 3 E + Q + normal attacks until Xingqiu Q expires
