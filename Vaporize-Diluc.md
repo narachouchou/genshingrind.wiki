@@ -13,8 +13,7 @@ Even if you don’t end up playing this, I highly recommend building Bennett, th
 | ---| ---| --- | --- | --- |
 | Bennett| Festering Desire | 4p Noblesse Oblige | Healing Bonus circlet, ER sands, HP goblet | Q |
 | Xingqiu | Primordial Jade Cutter /Sacrificial Sword[1] | 2p Noblesse Oblige, 2p Heart of Depth/4p Emblem of Severed Fate | ECrit rate/dmg circlet, ER/attack sands, hydro goblet | Q > E |
-| Kazuha | Iron Sting/Sacrificial Sword/Favonius Sword[2] | 4p Viridescent Venerer | EM circlet, EM/ ER sands, EM goblet | QQ > E > normal attack (doesn’t
-require high levels) |
+| Kazuha | Iron Sting/Sacrificial Sword/Favonius Sword[2] | 4p Viridescent Venerer | EM circlet, EM/ ER sands, EM goblet | QQ > E > normal attack (doesn’t require high levels) |
 | Diluc | Wolf’s Gravestone | 4p Crimson Witch of Flames | Crit damage circlet, EM sands[3], Pyro goblet | Normal attack > E > Q |
 
 ## Footnotes
