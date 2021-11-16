@@ -12,8 +12,8 @@ I’ll only discuss Splitbedo here.
 | Primordial Jade Cutter | 2p Archaic Petra, 2p Noblesse Oblige[1] | DEF/crit rate/crit damage circlet[2], DEF sands, Geo goblet | E > Q |
 
 ## Footnotes
-[1] With the new artifact set coming out, his best set will likely change. Best to wait a bit and see.
-[2] Depends on your crit ratio.
+1. With the new artifact set coming out, his best set will likely change. Best to wait a bit and see.
+2. Depends on your crit ratio.
 
 # Team comps
 Thanks to Geo generally not interfering with reactions and his off-field damage, Albedo can kind of go anywhere LOL. If you have an empty slot on a team, it’s fine to put him in!
