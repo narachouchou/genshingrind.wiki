@@ -9,6 +9,10 @@ Just so you know, this does not mean that you can only run these teams to clear 
 
 All in all, these comps are more optimal: at the same level of investment as less meta comps, they will largely perform better and faster. Do keep in mind that certain enemies may require adjustments to team compositions (the Hypostases, Oceanid zoo, etc.).
 
+* [Morgana](https://github.com/narachouchou/genshingrind/wiki/Morgana)
+* [Vaporize Diluc](https://github.com/narachouchou/genshingrind/wiki/Vaporize-Diluc)
+* [Albedo](https://github.com/narachouchou/genshingrind/wiki/Albedo)
+
 ## Random tips
 * Artifact main stat > set bonus, except in the case of Viridescent Venerer.
 * Don’t throw out all your artifacts, even if the subs aren’t great! You don’t have a single hydro goblet. :(
