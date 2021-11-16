@@ -1,4 +1,4 @@
-![](https://www.hoyolab.com/article/383122)
+![](https://upload-os-bbs.mihoyo.com/upload/2021/05/22/13740556/7452071cdf8977e87f04367295eae260_8310756645345974815.png?x-oss-process=image/auto-orient,0/interlace,1/format,png)
 Basically an intense permafreeze comp, this is extremely powerful and easy to play against mobs and smaller opponents that can be crowd controlled (CCed) and frozen. However, it is weaker against bosses such as Maguu Kenki, and enemies that are immune to CC (ruin guards, etc.).
 
 There are a number of variations on this comp. The original is **Ganyu/Mona/Diona/Venti**, with newer iterations including Ayaka instead of Ganyu or Kokomi as an alternative to Mona. Interestingly, the variation with the highest damage ceiling is Ganyu/Mona/Ayaka/Venti (Mona may fill the healer role with Prototype Amber here).
